@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "pugbuddy",
+	"version": "${version}",
+	"name": "Pug Buddy",
+	"description": "A little pug that follows you everywhere. Client-side: only you can see him.",
+	"authors": ["pugoffical"],
+	"license": "MIT",
+	"icon": "assets/pugbuddy/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.pugoffical.pugbuddy.PugBuddyClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
